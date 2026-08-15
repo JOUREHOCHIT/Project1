@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Student
+comment1.params=name\ library
+comment1.target=Student(java.lang.String,\ Library)
+comment2.params=
+comment2.target=boolean\ finishedStudies()
+comment3.params=
+comment3.target=void\ study()
+comment4.params=
+comment4.target=void\ describe()
+comment5.params=
+comment5.target=void\ borrowTextBook()
+comment6.params=
+comment6.target=void\ readChapter()
+comment7.params=
+comment7.target=void\ closeAndReturnBook()
+comment8.params=
+comment8.target=java.lang.String\ getDescription()
+comment9.params=
+comment9.target=java.lang.String\ getName()
+numComments=10

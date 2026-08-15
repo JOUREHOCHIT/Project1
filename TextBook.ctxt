@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=TextBook
+comment1.params=title\ totalChapters
+comment1.target=TextBook(java.lang.String,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getTitle()
+comment3.params=
+comment3.target=void\ readNextChapter()
+comment4.params=
+comment4.target=boolean\ isFinished()
+comment5.params=
+comment5.target=void\ closeBook()
+comment6.params=
+comment6.target=void\ describe()
+comment7.params=
+comment7.target=java.lang.String\ getDescription()
+numComments=8
